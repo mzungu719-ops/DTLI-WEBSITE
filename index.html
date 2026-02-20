@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DTLI - Home</title>
+
+<!-- Google Font for nicer typography -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+/* Reset & General */
+body, h1, h2, p, a {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+/* Navigation */
+nav {
+    background-color: #f4a300; /* mustard */
+    padding: 15px 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    position: relative;
+    background-color: #fff;
+}
+
+.hero-text {
+    flex: 1 1 400px;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-text h1 {
+    font-size: 2.5em;
+    color: #f4a300; /* mustard */
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.download-btn {
+    padding: 12px 25px;
+    background-color: #f4a300;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background-color: #e59300;
+}
+
+/* Hero Image */
+.hero-image {
+    flex: 1 1 300px;
+    text-align: center;
+}
+
+.hero-image .logo {
+    width: 250px;
+    max-width: 100%;
+}
+
+/* Section Styling */
+.section {
+    position: relative;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+    background-color: #f4a300; /* mustard */
+    overflow: hidden;
+}
+
+.section::before {
+    content: "";
+    background: url('images/logo.jpg') no-repeat center center;
+    background-size: 50%;
+    opacity: 0.05;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    height: 80%;
+    z-index: 0;
+}
+
+.section h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: white;
+    z-index: 1;
+    position: relative;
+}
+
+.section p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: white;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    z-index: 1;
+    position: relative;
+}
+
+.section .highlight {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    font-size: 0.9em;
+}
+
+/* WhatsApp Button */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+    }
+    .section h2 {
+        font-size: 2em;
+    }
+    .section p {
+        font-size: 1em;
+    }
+    .section::before {
+        background-size: 70%;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+<a href="index.html">Home</a>
+<a href="achievements.html">Achievements</a>
+<a href="impact.html">Impact</a>
+<a href="team.html">Team</a>
+<a href="reviews.html">Reviews</a>
+<a href="newsletter.html">Newsletter</a>
+<a href="contact.html">Contact</a>
+<a href="admin.html">Admin</a>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>DURBAN TEXTILE AND LEATHER INCUBATOR</h1>
+        <p>Growing Prosperous & Globally Competitive SMMEs</p>
+        <a href="Annual_Report_2025.pdf" class="download-btn" download>
+        Download Annual Report
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/logo.jpg" class="logo">
+    </div>
+</div>
+
+<!-- About Section -->
+<section class="section">
+<h2>About DTLI</h2>
+<p class="highlight">
+The Durban Textile and Leather Incubator (DTLI) is a specialized business incubator focused on supporting and developing sustainable Small, Medium, and Micro Enterprises (SMMEs) within the clothing, textile, footwear, and leather value chain in KwaZulu-Natal. 
+DTLI provides structured incubation support aimed at strengthening competitiveness, innovation, and market access.
+</p>
+</section>
+
+<!-- Vision, Mission & Values -->
+<section class="section">
+    <h2>Vision</h2>
+    <p class="highlight">
+        Growing prosperous and dynamic textile and leather SMMEs that are locally and globally competitive.
+    </p>
+
+    <h2>Mission</h2>
+    <p class="highlight">
+        To provide incubation for SMMEs within the clothing, textile, footwear and leather sector that addresses local challenges while being recognised as a globally competitive player.
+    </p>
+
+    <h2>Values</h2>
+    <p class="highlight">
+        Integrity | Needs Driven | Teamwork | Respect | Commitment | Consistency | Professionalism
+    </p>
+
+    <h2>Value Proposition</h2>
+    <p class="highlight">
+        DTLI supports and grows sustainable SMMEs within the Clothing, Textile, Footwear and Leather value chain to increase employment, stimulate economic growth, and build globally competitive enterprises in KwaZulu-Natal.
+    </p>
+</section>
+
+<!-- Footer -->
+<footer>
+© 2026 DTLI
+</footer>
+
+<!-- WhatsApp Contact -->
+<a href="https://wa.me/27686620361" class="whatsapp">💬</a>
+
+</body>
+</html>
